@@ -11,17 +11,19 @@ const contactDetails = [
   {
     icon: MapPin,
     title: "Our Location",
-    value: "Faridabad, Haryana, India"
+    value: "Shop No. 20, Tigaon Road, Near Ambedkar Chowk, Opposite Aggarwal College, Bohra Enclave East, Brahman Wara, Sector 1, Ballabhgarh, Faridabad, Haryana – 121004, India."
   },
   {
     icon: Phone,
     title: "Phone Number",
-    value: "Add Your Phone Number"
+    value: "82859 26261",
+    link: "tel:+918285926261"
   },
   {
     icon: Mail,
     title: "Email Address",
-    value: "Add Your Email Address"
+    value: "r.ravikumar070791@gmail.com",
+    link: "mailto:r.ravikumar070791@gmail.com"
   }
 ];
 
@@ -104,9 +106,18 @@ export default function Contact() {
                       {item.title}
                     </h4>
 
-                    <p className="text-gray-400 text-sm mt-2">
-                      {item.value}
-                    </p>
+                    {item.link ? (
+  <a
+    href={item.link}
+    className="text-gray-400 text-sm mt-2 block hover:text-[#C5A46D] transition-colors"
+  >
+    {item.value}
+  </a>
+) : (
+  <p className="text-gray-400 text-sm mt-2 leading-7 max-w-md">
+    {item.value}
+  </p>
+)}
                   </div>
                 </div>
               );

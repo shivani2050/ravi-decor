@@ -87,7 +87,7 @@ export default function Navbar() {
         {/* CONTACT BUTTON */}
         <div className="hidden lg:block">
           <a
-            href="https://wa.me/918285926261"
+            href="https://wa.me/918285926261  "
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-3
